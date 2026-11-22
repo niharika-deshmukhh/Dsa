@@ -153,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1668-maximum-repeating-substring](https://github.com/niharika-deshmukhh/Dsa/tree/master/1668-maximum-repeating-substring) |
 | [1796-second-largest-digit-in-a-string](https://github.com/niharika-deshmukhh/Dsa/tree/master/1796-second-largest-digit-in-a-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/niharika-deshmukhh/Dsa/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [2124-check-if-all-as-appears-before-all-bs](https://github.com/niharika-deshmukhh/Dsa/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/niharika-deshmukhh/Dsa/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 | [3498-reverse-degree-of-a-string](https://github.com/niharika-deshmukhh/Dsa/tree/master/3498-reverse-degree-of-a-string) |
 ## Dynamic Programming
